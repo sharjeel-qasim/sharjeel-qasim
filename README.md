@@ -2,7 +2,7 @@
 
 # Hi there, I'm Sharjeel Qasim 👋
 
-[![Senior Software Engineer (8+ Years) · 7x Certified (6x Microsoft + Redis) · .NET • Azure • React.js • AI](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=650&height=45&lines=Senior+Software+Engineer+(8%2B+Years);7x+Certified+(6x+Microsoft+%2B+Redis);.NET+%E2%80%A2+Azure+%E2%80%A2+React.js+%E2%80%A2+AI;Distributed+Systems+%26+Cloud+Architect;M.Sc.+AI+%40+THI+Germany)](https://git.io/typing-svg)
+[![Senior Software Engineer (8+ Years) · 8x Certified (7x Microsoft + Redis) · .NET • Azure • React.js • AI](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=650&height=45&lines=Senior+Software+Engineer+(8%2B+Years);8x+Certified+(7x+Microsoft+%2B+Redis);.NET+%E2%80%A2+Azure+%E2%80%A2+React.js+%E2%80%A2+AI;Distributed+Systems+%26+Cloud+Architect;M.Sc.+AI+%40+THI+Germany)](https://git.io/typing-svg)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sharjeelqasim/">
@@ -14,7 +14,7 @@
   </a>
   &nbsp;&nbsp;
   <a href="https://learn.microsoft.com/en-us/users/sqasim/transcript/vn4woiyznnnzrgl">
-    <img src="https://img.shields.io/badge/Microsoft_Transcript-6x_Certified-0089D6?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Transcript" />
+    <img src="https://img.shields.io/badge/Microsoft_Transcript-7x_Certified-0089D6?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Transcript" />
   </a>
 </p>
 
@@ -34,7 +34,7 @@ Currently pursuing a **Master's Degree in Artificial Intelligence** at **Technis
 
 ---
 
-### 🏆 7x Certified: Microsoft & Redis Credentials
+### 🏆 8x Certified: Microsoft & Redis Credentials
 
 <div align="center">
   <a href="https://learn.microsoft.com/en-us/users/sqasim/transcript/vn4woiyznnnzrgl">
@@ -46,14 +46,26 @@ Currently pursuing a **Master's Degree in Artificial Intelligence** at **Technis
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h4>🦾 Microsoft Certified: Azure AI Apps and Agents Developer Associate</h4>
+      <p><b>Code:</b> AI-103 &nbsp;|&nbsp; <b>Issuer:</b> Microsoft</p>
+      <p><i>Building and deploying generative AI apps and agents with Microsoft Foundry: single- and multi-agent workflows, Azure OpenAI, RAG, and AI safety.</i></p>
+    </td>
+    <td width="50%" valign="top">
       <h4>🤖 Microsoft Certified: Azure AI Engineer Associate</h4>
       <p><b>Code:</b> AI-102 &nbsp;|&nbsp; <b>Issuer:</b> Microsoft</p>
       <p><i>Building, managing, and deploying AI solutions using Azure OpenAI, Cognitive Services, NLP, Computer Vision, and Microsoft Foundry.</i></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>💻 Microsoft Certified: Azure Developer Associate</h4>
       <p><b>Code:</b> AZ-204 &nbsp;|&nbsp; <b>Issuer:</b> Microsoft</p>
       <p><i>Designing, building, testing, and maintaining cloud applications, Azure Functions, App Services, Cosmos DB, and secure API integrations.</i></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🔴 Redis Certified: Redis Associate Developer</h4>
+      <p><b>Credential ID:</b> <code>192990659</code> &nbsp;|&nbsp; <b>Issuer:</b> Redis</p>
+      <p><i>Data Modeling, High-Performance Caching, <code>StackExchange.Redis</code> multiplexing, Redis Stack (JSON, Search, TimeSeries), Streams, and Concurrency.</i></p>
     </td>
   </tr>
   <tr>
@@ -71,7 +83,7 @@ Currently pursuing a **Master's Degree in Artificial Intelligence** at **Technis
   <tr>
     <td width="50%" valign="top">
       <h4>🧠 Microsoft Certified: Azure AI Fundamentals</h4>
-      <p><b>Code:</b> AI-900 &nbsp;|&nbsp; <b>Issuer:</b> Microsoft</p>
+      <p><b>Code:</b> AI-901 &nbsp;|&nbsp; <b>Issuer:</b> Microsoft</p>
       <p><i>Machine Learning, Computer Vision, NLP, Conversational AI, Generative AI models, and Responsible AI principles.</i></p>
     </td>
     <td width="50%" valign="top">
@@ -81,12 +93,7 @@ Currently pursuing a **Master's Degree in Artificial Intelligence** at **Technis
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h4>🔴 Redis Certified: Redis Associate Developer</h4>
-      <p><b>Credential ID:</b> <code>192990659</code> &nbsp;|&nbsp; <b>Issuer:</b> Redis</p>
-      <p><i>Data Modeling, High-Performance Caching, <code>StackExchange.Redis</code> multiplexing, Redis Stack (JSON, Search, TimeSeries), Streams, and Concurrency.</i></p>
-    </td>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h4>📜 Academic Honors & Programming Awards</h4>
       <p>🥉 <b>Bronze Medal</b> — 116th Convocation of CIIT Wah<br/>
       🏆 <b>Winner</b> — ACMA Speed Programming Competition<br/>
